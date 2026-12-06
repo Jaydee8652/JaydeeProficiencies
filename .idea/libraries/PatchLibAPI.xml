@@ -1,9 +1,11 @@
 <component name="libraryTable">
   <library name="PatchLibAPI">
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../PatchLib/jars/PatchLibAPI.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../! PatchLib !-1.1.2/jars/PatchLibAPI.jar!/" />
     </CLASSES>
     <JAVADOC />
-    <SOURCES />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../! PatchLib !-1.1.2/jars/PatchLibAPI.jar!/" />
+    </SOURCES>
   </library>
 </component>

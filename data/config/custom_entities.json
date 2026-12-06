@@ -1,0 +1,34 @@
+{
+	"jdp_explosionPlanetaryEffect":{
+        "defaultName":"NULL", # used if name=null in addCustomEntity()
+        "nameInText":"NULL",
+        "shortName":"NULL",
+        "icon":"graphics/icons/relay_makeshift.png",
+        "iconWidth":12,
+        "iconHeight":12,
+        "spriteWidth":260,
+        "spriteHeight":260,
+        "customDescriptionId":"int_array",
+        "interactionImage":"graphics/illustrations/comm_relay.jpg",
+        "defaultRadius":0, # used if radius<0 in addCustomEntity()
+        "showInCampaign":true, # show in campaign layer
+        "showIconOnMap":false,
+        "showNameOnMap":false,
+		"renderShadow":false, #true,
+		"useLightColor":false,
+        "nameFontScale":1,
+        "nameAngle":0,
+        "nameColor":[70,200,255,0],
+        "nameShadowColor":[0,0,0,0],
+        "scaleNameWithZoom":false,
+        "scaleIconWithZoom":true,
+        "renderCircleIndicator":false, # make clickable
+        "renderCircleIndicatorSelectionFlash":false,
+        "layers":[TERRAIN_3], # what layer(s) to render in. See CampaignEngineLayers.java for possible values,
+       	"pluginClass":"Jaydee8652.JaydeeProficiencies.utils.campaign.jdp_explosionPlanetaryEffect",
+
+       
+    },
+}
+
+

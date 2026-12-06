@@ -13,9 +13,7 @@ import com.fs.starfarer.api.ui.TooltipMakerAPI
 import com.fs.starfarer.api.ui.UIComponentAPI
 import com.fs.starfarer.api.ui.UIPanelAPI
 import com.fs.starfarer.api.util.Misc
-import com.fs.starfarer.campaign.CampaignProgressIndicator
 import com.fs.starfarer.campaign.ui.fleet.FleetMemberView
-import com.fs.starfarer.ui.n
 import lunalib.lunaUI.elements.LunaElement
 import java.util.Collections
 

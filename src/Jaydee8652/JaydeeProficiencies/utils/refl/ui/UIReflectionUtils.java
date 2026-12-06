@@ -90,7 +90,6 @@ public class UIReflectionUtils {
         return makeCheckbox(text, font, color, size, null, false, handler);
     }
 
-
     public static Button makeCheckbox(String text, String font, Color color, ButtonAPI.UICheckboxSize size, Object shortcutKey, Boolean putLast, ListenerFactory.CheckboxPlugin handler) {
         var label = Global.getSettings().createLabel(text, font);
 

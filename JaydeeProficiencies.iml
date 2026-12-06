@@ -6,12 +6,13 @@
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
+    <orderEntry type="library" exported="" name="PatchLibAPI" level="project" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="library" exported="" name="LazyLib-Kotlin" level="project" />
     <orderEntry type="library" exported="" name="KotlinJavaRuntime" level="project" />
     <orderEntry type="library" exported="" name="LazyLib" level="project" />
     <orderEntry type="library" exported="" name="LunaLib" level="project" />
-    <orderEntry type="library" exported="" name="MagicLib-Kotlin" level="project" />
+    <orderEntry type="library" exported="" name="MagicLib" level="project" />
     <orderEntry type="library" exported="" name="MagicLib1" level="project" />
     <orderEntry type="library" exported="" name="starfarer.api" level="project" />
     <orderEntry type="library" exported="" name="lw_Console" level="project" />
@@ -26,16 +27,5 @@
     </orderEntry>
     <orderEntry type="library" exported="" name="ExerelinCore" level="project" />
     <orderEntry type="library" exported="" name="SecondInCommand" level="project" />
-    <orderEntry type="module-library" exported="">
-      <library>
-        <CLASSES>
-          <root url="jar://$MODULE_DIR$/../PatchLib/jars/PatchLibAPI.jar!/" />
-        </CLASSES>
-        <JAVADOC />
-        <SOURCES>
-          <root url="jar://$MODULE_DIR$/../PatchLib/jars/PatchLibAPI.jar!/" />
-        </SOURCES>
-      </library>
-    </orderEntry>
   </component>
 </module>

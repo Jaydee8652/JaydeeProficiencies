@@ -1,3 +1,10 @@
+Version 2.1.1 (2026/12/06)
+Twinsies Hotfix 
+
+-Fixed a loading crash if used without JaydeePiracy
+-Removed an unused reference to obf code. Should never have caused issues anyway though
+
+----------------------------------------------------------
 Version 2.1.0 (2026/11/19) - NOT SAVE COMPATIBLE - 0.98.5a
 Version Version Versioning 
 
